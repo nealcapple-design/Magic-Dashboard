@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 320x180dp Android TV / Google TV / Fire TV Home Screen Banner -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Deep Twilight Background -->
+    <path
+        android:fillColor="#071026"
+        android:pathData="M0,0h320v180h-320z" />
+    <path
+        android:fillColor="#132A5E"
+        android:pathData="M0,0 L320,0 L320,120 Q160,165 0,120 Z" />
+    <!-- Castle Silhouette -->
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M115,155 L115,112 L132,112 L132,90 L148,90 L148,68 L160,40 L172,68 L172,90 L188,90 L188,112 L205,112 L205,155 Z" />
+    <!-- Golden Wishing Star -->
+    <path
+        android:fillColor="#F5C85B"
+        android:pathData="M160,14 L163.5,24.5 L174.5,24.5 L165.5,31 L169,41.5 L160,35 L151,41.5 L154.5,31 L145.5,24.5 L156.5,24.5 Z" />
+    <!-- Gold Accent Bar -->
+    <path
+        android:fillColor="#F5C85B"
+        android:pathData="M90,158h140v4h-140z" />
+</vector>
